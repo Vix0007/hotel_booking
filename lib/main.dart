@@ -1,6 +1,6 @@
 // Student Name : Vickson Ferrel Anak Raymond Lenggu
 // Student ID   : 106641
-// Course       : Mobile Application Development
+// Course       : TMA3084 Software Engineering Lab (Sem 1 2026/2027)
 // Project      : Hotel Booking Application Using Flutter
 
 import 'package:flutter/material.dart';
