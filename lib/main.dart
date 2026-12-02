@@ -1,3 +1,8 @@
+// Student Name : Vickson Ferrel Anak Raymond Lenggu
+// Student ID   : 106641
+// Course       : Mobile Application Development
+// Project      : Hotel Booking Application Using Flutter
+
 import 'package:flutter/material.dart';
 
 void main() => runApp(const HotelApp());
